@@ -70,11 +70,6 @@ python gradcam.py --model_path models/efficientnetb3_best.h5 --image_path path/t
 - Deploy as web application for clinical use
 - Optimize models for edge devices
 
-##  Documentation
-
-For detailed methodology, complete results, and technical analysis, please refer to our research paper:
-
-
 
 ---
 
